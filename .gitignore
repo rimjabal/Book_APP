@@ -2,7 +2,8 @@
 *.iml
 .gradle
 /local.properties
-/.idea/
+.idea/
+app/.idea/
 /build
 /captures
 .externalNativeBuild
