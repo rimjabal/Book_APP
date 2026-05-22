@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Books" />
+    <item
+        android:id="@+id/nav_vibe"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Vibe" />
+    <item
+        android:id="@+id/nav_read"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="My Reads" />
+    <item
+        android:id="@+id/nav_mood"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Mood" />
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Account" />
+</menu>

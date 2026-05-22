@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Royal Blue Theme -->
+    <color name="royal_dark">#0A0E1A</color>       <!-- deepest background -->
+    <color name="royal_surface">#111827</color>     <!-- card/surface background -->
+    <color name="royal_card">#1A2235</color>        <!-- elevated card -->
+    <color name="royal_primary">#4F6FE8</color>     <!-- royal blue accent -->
+    <color name="royal_primary_dark">#3A56C8</color>
+    <color name="royal_gold">#F0B429</color>        <!-- gold accent for ratings -->
+    <color name="royal_text">#E8EAF6</color>        <!-- primary text -->
+    <color name="royal_text_secondary">#8892B0</color>
+    <color name="royal_divider">#1E2A42</color>
+
+    <!-- Legacy names kept so old references don't break -->
+    <color name="primary_red">#4F6FE8</color>
+    <color name="dark_gray">#0A0E1A</color>
+    <color name="light_gray">#111827</color>
+    <color name="medium_gray">#8892B0</color>
+    <color name="rating_yellow">#F0B429</color>
+</resources>
