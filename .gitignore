@@ -1,0 +1,24 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Secrets
+google-services.json
+new.properties
+app/src/main/java/new.properties
+app/google-services.json
+
+# Backend
+backend/__pycache__/
+backend/*.db
+backend/.venv/
+backend/venv/
+
+# System
+.DS_Store

@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BooksApp_RimJabal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/royal_primary</item>
+        <item name="colorPrimaryDark">@color/royal_primary_dark</item>
+        <item name="colorAccent">@color/royal_gold</item>
+        <item name="android:colorBackground">@color/royal_dark</item>
+        <item name="android:windowBackground">@color/royal_dark</item>
+        <item name="android:textColorPrimary">@color/royal_text</item>
+        <item name="android:textColorSecondary">@color/royal_text_secondary</item>
+        <item name="colorSurface">@color/royal_surface</item>
+        <item name="colorOnSurface">@color/royal_text</item>
+        <item name="android:statusBarColor">@color/royal_dark</item>
+        <item name="android:navigationBarColor">@color/royal_dark</item>
+    </style>
+    <style name="Theme.BooksApp_RimJabal" parent="Base.Theme.BooksApp_RimJabal" />
+</resources>
